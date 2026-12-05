@@ -1,4 +1,3 @@
-<img src="https://github-readme-stats.vercel.app/api?username=huajiking402&show_icons=true&theme=dark&locale=cn#gh-dark-mode-only" />
 - I am HuaJiKing402. I want to study in Github and try to make some contributions to the community.
 - 您好！我是 HuaJiKing402 你也可以叫我滑稽王
 - 梦想成为一位 Older 或者是独立游戏开发者
